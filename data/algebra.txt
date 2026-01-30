@@ -1,0 +1,19 @@
+Första kvadreringsregeln;$(a+b)^2 = a^2 + 2ab + b^2$
+Andra kvadreringsregeln;$(a-b)^2 = a^2 - 2ab + b^2$
+Konjugatregeln;$(a+b)(a-b) = a^2 - b^2$
+PQ-formeln;$x = -\frac{p}{2} \pm \sqrt{(\frac{p}{2})^2 - q}$
+Logaritmlag $\lg(ab)$;$\lg a + \lg b$
+Logaritmlag $\lg(\frac{a}{b})$;$\lg a - \lg b$
+Logaritmlag $\lg(a^b)$;$b \lg a$
+Definition av $i$;$i^2 = -1$
+Potenslag $a^0$;$1$
+Potenslag $a^{-n}$;$\frac{1}{a^n}$
+Potenslag $a^{1/2}$;$\sqrt{a}$
+Potenslag $a^m \cdot a^n$;$a^{m+n}$
+Potenslag $(a^b)^c$;$a^{bc}$
+Nollproduktmetoden;$a \cdot b = 0 \implies a=0$ eller $b=0$
+Basen $e$;$\approx 2.71828$
+Aritmetisk summa;$S_n = n \frac{a_1 + a_n}{2}$
+Geometrisk summa;$S_n = a_1 \frac{k^n - 1}{k - 1}$
+Logaritmlag $e^{\ln x}$;$x$
+Linjär funktion;$y = kx + m$

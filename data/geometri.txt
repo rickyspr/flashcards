@@ -1,0 +1,20 @@
+Pythagoras sats;$a^2 + b^2 = c^2$
+Trigonometriska ettan;$\sin^2 v + \cos^2 v = 1$
+Area av en cirkel;$\pi r^2$
+Omkrets av en cirkel;$2\pi r$
+Area av en triangel;$\frac{b \cdot h}{2}$
+Sinussatsen;$\frac{a}{\sin A} = \frac{b}{\sin B}$
+Cosinussatsen;$c^2 = a^2 + b^2 - 2ab \cos C$
+Areasatsen triangel;$\frac{ab \sin C}{2}$
+Volym av ett klot;$\frac{4\pi r^3}{3}$
+Mantelyta klot;$4\pi r^2$
+Volym av en cylinder;$\pi r^2 h$
+Volym av en kon;$\frac{\pi r^2 h}{3}$
+Vinkelsumma triangel;$180^\circ$
+Vinkelsumma n-hörning;$(n-2) \cdot 180^\circ$
+Definition av $\tan(v)$;$\frac{\sin v}{\cos v}$
+$\sin(30^\circ)$;$\frac{1}{2}$
+$\cos(60^\circ)$;$\frac{1}{2}$
+$\sin(90^\circ)$;$1$
+$\cos(90^\circ)$;$0$
+Yttervinkelsatsen;$v = a + b$
